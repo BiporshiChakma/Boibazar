@@ -1,10 +1,6 @@
 # 📚 Boibazar – Online Book Marketplace
 
-\<p align="center">   \<strong>A Modern and Responsive Online Book Marketplace\</strong> \</p>
 
-\<p align="center">   \<a href="[https://boibazar.netlify.app/](https://boibazar.netlify.app/)">     \<strong>🌐 Live Demo – Visit Boibazar\</strong>   \</a> \</p>
-
-\<p align="center">   \<a href="[https://github.com/BiporshiChakma/Boibazar](https://github.com/BiporshiChakma/Boibazar)">     GitHub Repository   \</a> \</p>
 
 ---
 
